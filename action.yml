@@ -79,7 +79,7 @@ runs:
         node-version: '20'
 
     - name: Restore Skillproof cache
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       with:
         path: ${{ inputs.cache-dir }}
         key: skillproof-v1-${{ runner.os }}-${{ github.sha }}
