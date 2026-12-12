@@ -193,6 +193,6 @@ runs:
     - name: Upload Pages artifact
       id: upload-pages
       if: ${{ steps.run.outputs.report-path != '' }}
-      uses: actions/upload-pages-artifact@v3
+      uses: actions/upload-pages-artifact@v5
       with:
         path: '_skillproof_pages_tmp'
